@@ -286,4 +286,3 @@ This project is inspired by
 # Author
 
 **Shubham Bhardwaj**
-**IIT Roorkee**
